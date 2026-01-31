@@ -2,7 +2,7 @@
   "name": "hytale-ui-ultimate",
   "displayName": "Hytale UI Ultimate",
   "description": "Syntax highlighting for Hytale UI .ui files",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "MBRound18",
   "private": false,
   "license": "AGPL-3.0",
@@ -14,6 +14,7 @@
     "Programming Languages",
     "Other"
   ],
+  "icon": "icon.png",
   "activationEvents": [
     "onLanguage:hytale-ui",
     "onLanguage:java",
@@ -65,7 +66,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git@github.com:mbround18/hytale-ui-vscode-extension.git"
+    "url": "https://github.com/mbround18/hytale-ui-vscode-extension"
   },
   "bugs": {
     "url": "https://github.com/mbround18/hytale-ui-vscode-extension/issues"
