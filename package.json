@@ -1,0 +1,73 @@
+{
+  "name": "hytale-ui-ultimate",
+  "displayName": "Hytale UI Ultimate",
+  "description": "Syntax highlighting for Hytale UI .ui files",
+  "version": "0.1.0",
+  "publisher": "MBRound18",
+  "private": false,
+  "license": "AGPL-3.0",
+  "main": "./extension.js",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Other"
+  ],
+  "activationEvents": [
+    "onLanguage:hytale-ui",
+    "onLanguage:java",
+    "onStartupFinished"
+  ],
+  "keywords": [
+    "hytale",
+    "ui",
+    "syntax",
+    "lsp",
+    "language"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "hytale-ui-ultimate",
+        "aliases": [
+          "Hytale UI Ultimate",
+          "hytale-ui-ultimate"
+        ],
+        "extensions": [
+          ".ui"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "hytale-ui-ultimate",
+        "scopeName": "source.hytale-ui-ultimate",
+        "path": "./syntaxes/hytale-ui.tmLanguage.json"
+      }
+    ],
+    "configuration": {
+      "title": "Hytale UI Ultimate",
+      "properties": {
+        "hytaleUi.unpackedAssetsRoot": {
+          "type": "string",
+          "default": "data/assets/Common",
+          "description": "Path to unpacked server assets root (relative to workspace)."
+        },
+        "hytaleUi.enableAssetsIndexing": {
+          "type": "boolean",
+          "default": true,
+          "description": "Index unpacked server assets for UI import resolution and IntelliSense."
+        }
+      }
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:mbround18/hytale-ui-vscode-extension.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mbround18/hytale-ui-vscode-extension/issues"
+  }
+}

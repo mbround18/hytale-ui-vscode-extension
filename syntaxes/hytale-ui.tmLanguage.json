@@ -1,0 +1,96 @@
+{
+  "name": "Hytale UI",
+  "scopeName": "source.hytale-ui",
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#strings" },
+    { "include": "#colors" },
+    { "include": "#localization" },
+    { "include": "#numbers" },
+    { "include": "#keywords" },
+    { "include": "#preprocessor" },
+    { "include": "#params" },
+    { "include": "#properties" },
+    { "include": "#constructors" },
+    { "include": "#operators" }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        { "name": "comment.line.double-slash.hytale-ui", "match": "//.*$" },
+        {
+          "name": "comment.block.hytale-ui",
+          "begin": "/\\*",
+          "end": "\\*/"
+        }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.double.hytale-ui",
+          "begin": "\"",
+          "end": "\"",
+          "patterns": [
+            { "name": "constant.character.escape.hytale-ui", "match": "\\\\." }
+          ]
+        }
+      ]
+    },
+    "colors": {
+      "patterns": [
+        {
+          "name": "constant.other.color.hytale-ui",
+          "match": "#[0-9a-fA-F]{6}([0-9a-fA-F]{2})?(\\([0-9.]+\\))?"
+        }
+      ]
+    },
+    "localization": {
+      "patterns": [
+        {
+          "name": "constant.other.localization.hytale-ui",
+          "match": "%[A-Za-z_][A-Za-z0-9_]*(\\.[A-Za-z_][A-Za-z0-9_]*)*"
+        }
+      ]
+    },
+    "numbers": {
+      "patterns": [
+        { "name": "constant.numeric.hytale-ui", "match": "(?<![A-Za-z_])[-+]?[0-9]+(\\.[0-9]+)?" }
+      ]
+    },
+    "keywords": {
+      "patterns": [
+        { "name": "constant.language.boolean.hytale-ui", "match": "\\b(true|false)\\b" }
+      ]
+    },
+    "preprocessor": {
+      "patterns": [
+        { "name": "variable.other.definition.hytale-ui", "match": "@[A-Za-z_][A-Za-z0-9_]*" },
+        { "name": "variable.other.import.hytale-ui", "match": "\\$[A-Za-z_][A-Za-z0-9_]*" },
+        { "name": "entity.name.type.template.hytale-ui", "match": "\\$[A-Za-z_][A-Za-z0-9_]*\\.@[A-Za-z_][A-Za-z0-9_]*" },
+        { "name": "entity.name.tag.id.hytale-ui", "match": "#[A-Za-z_][A-Za-z0-9_]*" }
+      ]
+    },
+    "params": {
+      "patterns": [
+        { "name": "variable.parameter.hytale-ui", "match": "@[A-Za-z_][A-Za-z0-9_]*\\s*(?=\\=)" }
+      ]
+    },
+    "properties": {
+      "patterns": [
+        { "name": "variable.other.property.hytale-ui", "match": "\\b[A-Za-z_][A-Za-z0-9_]*\\s*(?=:)" }
+      ]
+    },
+    "constructors": {
+      "patterns": [
+        { "name": "entity.name.type.hytale-ui", "match": "\\b[A-Z][A-Za-z0-9_]*\\b" }
+      ]
+    },
+    "operators": {
+      "patterns": [
+        { "name": "keyword.operator.spread.hytale-ui", "match": "\\.\\.\\." },
+        { "name": "keyword.operator.arithmetic.hytale-ui", "match": "[+\\-*/]" }
+      ]
+    }
+  }
+}

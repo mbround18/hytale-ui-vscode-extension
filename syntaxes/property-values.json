@@ -1,0 +1,128 @@
+{
+  "params": {
+    "Alignment": [
+      "Center",
+      "Start"
+    ],
+    "CloseButton": [
+      "true"
+    ],
+    "HorizontalAlignment": [
+      "Center"
+    ],
+    "LayoutMode": [
+      "Top"
+    ],
+    "ShowIcon": [
+      "false",
+      "true"
+    ]
+  },
+  "properties": {
+    "Alignment": [
+      "Horizontal",
+      "Right",
+      "Vertical"
+    ],
+    "AllowUnselection": [
+      "true"
+    ],
+    "AreItemsDraggable": [
+      "false"
+    ],
+    "AutoFocus": [
+      "true"
+    ],
+    "AutoGrow": [
+      "false"
+    ],
+    "AutoScrollDown": [
+      "true"
+    ],
+    "Direction": [
+      "End",
+      "Start"
+    ],
+    "Disabled": [
+      "true"
+    ],
+    "HitTestVisible": [
+      "true"
+    ],
+    "InfoDisplay": [
+      "None"
+    ],
+    "IsReadOnly": [
+      "true"
+    ],
+    "KeepScrollPosition": [
+      "true"
+    ],
+    "LayoutMode": [
+      "Bottom",
+      "BottomScrolling",
+      "Center",
+      "CenterMiddle",
+      "Full",
+      "Left",
+      "LeftCenterWrap",
+      "LeftScrolling",
+      "Middle",
+      "MiddleCenter",
+      "Right",
+      "Top",
+      "TopScrolling"
+    ],
+    "MouseWheelScrollBehaviour": [
+      "HorizontalOnly"
+    ],
+    "NumberFieldStyle": [
+      "true"
+    ],
+    "Overscroll": [
+      "true"
+    ],
+    "PlaceholderStyle": [
+      "true"
+    ],
+    "RenderItemQualityBackground": [
+      "false",
+      "true"
+    ],
+    "ResizeAt": [
+      "End",
+      "Start"
+    ],
+    "ScrollbarStyle": [
+      "true"
+    ],
+    "ShowLabel": [
+      "false"
+    ],
+    "ShowScrollbar": [
+      "true"
+    ],
+    "ShowSearchInput": [
+      "true"
+    ],
+    "Style": [
+      "Bottom",
+      "Center",
+      "End",
+      "Start",
+      "false",
+      "true"
+    ],
+    "TextTooltipStyle": [
+      "TopLeft",
+      "true"
+    ],
+    "Value": [
+      "true"
+    ],
+    "Visible": [
+      "false",
+      "true"
+    ]
+  }
+}
