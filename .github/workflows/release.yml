@@ -18,7 +18,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 26
 
       - name: Package VSIX
         run: npx @vscode/vsce package -o hytale-ui-${{ github.ref_name }}.vsix
